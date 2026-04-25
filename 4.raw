@@ -1,0 +1,45 @@
+POST https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?AJAX=1&do_action=ajax_get_SYS_ListItem&ListItem_SN=LI-HS-0111&req_name=&CACHE=0&listname=HS000_107&time=1777102787951 HTTP/1.1
+host: habc.secom.com.tw
+Connection: keep-alive
+Content-Length: 20
+sec-ch-ua-platform: "Windows"
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+Accept: text/html, */*; q=0.01
+sec-ch-ua: "Google Chrome";v="147", "Not.A/Brand";v="8", "Chromium";v="147"
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+sec-ch-ua-mobile: ?0
+Origin: https://habc.secom.com.tw
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?reload=3F9D4A77-EC1E-4BB9-BAF2-27A6F43BF389&SN=HSC010&SM_SN=HSC&ST_SN=HS
+Accept-Language: zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7
+Cookie: ASP.NET_SessionId=zwe0cp4o0vijbuejy4cajf5t; AUTH_TOKEN=ed5b05e3-258f-40ad-b298-2b91242d339c
+
+AJAX_ASYNC_X=1&=err!HTTP/1.1 200 OK
+Cache-Control: private
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: No-referrer-when-downgrade
+Content-Security-Policy: default-src *;img-src 'self' data:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline';
+Date: Sat, 25 Apr 2026 07:36:32 GMT
+Content-Length: 2572
+
+return {
+flg_error : 0
+, msg : "取得『系統下拉項目』"
+, on_error : function () { jalert(this.msg); return (false); }
+, on_success : function () {  }
+, property : {
+flg_get_list : 1
+, message : "取得『系統下拉項目』"
+, TotalRowCount : 72
+, str_xml_data : "['Value','Label']"
+, str_xml_schema : "['System.Int32','System.String']"
+, str_csv_data : [['','(全部)',''],['774','(救援)服務諮詢',''],['772','Call out 服務',''],['796','PIR弱電',''],['793','PIR問題',''],['795','PIR復電',''],['792','日常生活衛教',''],['780','主動(一般)關懷',''],['752','主電源恢復',''],['751','主電源掉落',''],['758','主機自我測試',''],['760','主機自我測試異常',''],['753','主機弱電',''],['755','主機問題',''],['759','主機通電開機',''],['754','主機復電',''],['798','加購新壓扣',''],['778','外出通報(暫停服務)',''],['781','外宿通報 (暫停服務)',''],['3007','交通接送申請',''],['782','自主報安(589)',''],['783','自行報安',''],['784','住院通報(暫停服務)',''],['766','求救解除',''],['790','系統連線測試',''],['3022','協助聯絡居服員',''],['3023','協助聯絡社工',''],['3024','協助聯絡家訪員',''],['3021','協助聯絡聯絡人',''],['3025','協助聯繫外部單位',''],['767','受話方求救解除',''],['761','官方測試',''],['3001','居家服務申請',''],['776','居家服務諮詢',''],['3014','居家修繕申請',''],['3009','居家復健申請',''],['3011','居家護理申請',''],['787','抱怨電話',''],['768','治安事件',''],['3005','長照機構申請',''],['789','待追蹤',''],['764','個案結案',''],['3015','個案轉介申請',''],['794','家人送醫',''],['3008','家庭托顧申請',''],['769','消防事件',''],['3002','送餐服務申請',''],['770','送醫(改選醫警事件)',''],['3013','健康保健服務',''],['3026','推播至i守護',''],['838','設備排障',''],['3006','陪同就醫申請',''],['3010','喘息服務申請',''],['779','復歸通報(恢復服務)',''],['785','開通關懷',''],['788','感謝電話',''],['799','搬遷中，設備拆除',''],['762','裝機測試',''],['3012','緊急救援服務',''],['786','誤觸',''],['3004','輔具資源申請',''],['756','線路問題',''],['775','養護機構諮詢',''],['791','機器操作教導',''],['797','壓扣弱電',''],['757','壓扣問題',''],['765','醫警事件',''],['773','醫護諮詢',''],['771','離床通知',''],['3003','藥師送藥申請',''],['837','關懷慰留',''],['763','護理師家訪','']]
+}
+}

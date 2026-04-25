@@ -1,0 +1,45 @@
+POST https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?AJAX=1&do_action=ajax_get_SYS_ListItem&ListItem_SN=LI-HS-0063&req_name=&CACHE=0&listname=HS000_63&time=1777102787877 HTTP/1.1
+host: habc.secom.com.tw
+Connection: keep-alive
+Content-Length: 20
+sec-ch-ua-platform: "Windows"
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+Accept: text/html, */*; q=0.01
+sec-ch-ua: "Google Chrome";v="147", "Not.A/Brand";v="8", "Chromium";v="147"
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+sec-ch-ua-mobile: ?0
+Origin: https://habc.secom.com.tw
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?reload=3F9D4A77-EC1E-4BB9-BAF2-27A6F43BF389&SN=HSC010&SM_SN=HSC&ST_SN=HS
+Accept-Language: zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7
+Cookie: ASP.NET_SessionId=zwe0cp4o0vijbuejy4cajf5t; AUTH_TOKEN=ed5b05e3-258f-40ad-b298-2b91242d339c
+
+AJAX_ASYNC_X=1&=err!HTTP/1.1 200 OK
+Cache-Control: private
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: No-referrer-when-downgrade
+Content-Security-Policy: default-src *;img-src 'self' data:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline';
+Date: Sat, 25 Apr 2026 07:36:32 GMT
+Content-Length: 1519
+
+return {
+flg_error : 0
+, msg : "取得『系統下拉項目』"
+, on_error : function () { jalert(this.msg); return (false); }
+, on_success : function () {  }
+, property : {
+flg_get_list : 1
+, message : "取得『系統下拉項目』"
+, TotalRowCount : 32
+, str_xml_data : "['Value','Label']"
+, str_xml_schema : "['System.String','System.String']"
+, str_csv_data : [['','(全部)',''],['1201','新北巿公費(001)',''],['1202','嘉基醫院(002)',''],['1203','測試群組(999)',''],['1204','中保群組(003)',''],['1205','彰基群組(004)',''],['1208','基金會自費(007)',''],['1209','高雄市公費-老福(008)',''],['1210','高雄市公費-身障(009)',''],['1211','高雄市自費(010)',''],['1212','臺北市公費(011)',''],['1213','中華聖母基金會(012)',''],['1214','臺北市公費-身障(013)',''],['1215','臺北市健康照護',''],['1216','桃園市公費(014)',''],['1217','罕見疾病基金會(015)',''],['1218','基金會贊助(016)',''],['1219','伊甸愛心棧(017)',''],['1220','大千基金會(018)',''],['1221','雲林縣公費(019)',''],['1222','桃園市公費-身障(020)',''],['1226','智慧床墊群組(022)',''],['1227','新竹市公費(023)',''],['1228','屏基群組(024)',''],['1229','臺中市公費(025)',''],['1230','彰化縣公費(026)',''],['1231','新竹縣公費(027)',''],['1233','中保無限+(028)',''],['1234','退輔會群組(029)',''],['1235','基隆市公費(030)',''],['1236','嘉義群組(031)',''],['1237','新竹市公費-身障(032)','']]
+}
+}

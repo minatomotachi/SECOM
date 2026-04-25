@@ -1,0 +1,42 @@
+GET https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?AJAX=1&do_action=ajax_get_schema&name=SearchForm.xml&_=1777102787481 HTTP/1.1
+host: habc.secom.com.tw
+Connection: keep-alive
+sec-ch-ua-platform: "Windows"
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+Accept: text/html, */*; q=0.01
+sec-ch-ua: "Google Chrome";v="147", "Not.A/Brand";v="8", "Chromium";v="147"
+sec-ch-ua-mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?reload=3F9D4A77-EC1E-4BB9-BAF2-27A6F43BF389&SN=HSC010&SM_SN=HSC&ST_SN=HS
+Accept-Language: zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7
+Cookie: ASP.NET_SessionId=zwe0cp4o0vijbuejy4cajf5t; AUTH_TOKEN=ed5b05e3-258f-40ad-b298-2b91242d339c
+
+HTTP/1.1 200 OK
+Cache-Control: private
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: No-referrer-when-downgrade
+Content-Security-Policy: default-src *;img-src 'self' data:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline';
+Date: Sat, 25 Apr 2026 07:36:32 GMT
+Content-Length: 5942
+
+return {
+flg_error : 0
+, msg : "成功取得結構"
+, on_error : function () { jalert(this.msg); return (false); }
+, on_success : function () {  }
+, property : {
+flg_get_list : 1
+, message : "成功取得結構"
+, TotalRowCount : -1
+, str_xml_data : "['name','schema']"
+, str_xml_schema : "['System.String','System.String']"
+, str_csv_data : [['SearchForm.xml','<?xml version="1.0" encoding="utf-8" ?>\n<NewDataSet>\n  <Table1>\n    <NO>1</NO>\n    <seq>1</seq>\n    <KEY>1</KEY>\n    <NAME>agencies</NAME>\n    <TITLE>會員群組</TITLE>\n    <TYPE>String</TYPE>\n    <LEN>2</LEN>\n    <ELE_HIDE></ELE_HIDE>\n    <ELE_DISABLED></ELE_DISABLED>\n    <ELE_NAME>search.txt.agencies</ELE_NAME>\n    <ELE_VALUE></ELE_VALUE>\n    <ELE_DEFAULT></ELE_DEFAULT>\n    <ELE_TYPE>select</ELE_TYPE>\n    <ELE_PARAM>size="1" class="form-control"</ELE_PARAM>\n    <SYS_LIST_ITEM>LI-HS-0063,HS000_63</SYS_LIST_ITEM>\n    <URL></URL>\n    <ELE_LIST></ELE_LIST>\n    <ELE_INIT></ELE_INIT>\n    <ELE_MEMO>會員群組</ELE_MEMO>\n    <DATA></DATA>\n  </Table1>\n  <Table1>\n    <NO>2</NO>\n    <seq>2</seq>\n    <KEY></KEY>\n    <NAME>msg_id</NAME>\n    <TITLE>訊息種類</TITLE>\n    <TYPE>String</TYPE>\n    <LEN>10</LEN>\n    <ELE_HIDE></ELE_HIDE>\n    <ELE_DISABLED></ELE_DISABLED>\n    <ELE_NAME>search.txt.msg_id</ELE_NAME>\n    <ELE_VALUE></ELE_VALUE>\n    <ELE_DEFAULT></ELE_DEFAULT>\n    <ELE_TYPE>select</ELE_TYPE>\n    <ELE_PARAM>size="1" class="form-control"</ELE_PARAM>\n    <SYS_LIST_ITEM>LI-HS-0038,HS000_38</SYS_LIST_ITEM>\n    <URL></URL>\n    <ELE_LIST></ELE_LIST>\n    <ELE_INIT></ELE_INIT>\n    <ELE_MEMO>訊息種類</ELE_MEMO>\n    <DATA></DATA>\n  </Table1>\n  <Table1>\n    <NO>3</NO>\n    <seq>3</seq>\n    <KEY>1</KEY>\n    <NAME>process_method</NAME>\n    <TITLE>提供服務類別</TITLE>\n    <TYPE>String</TYPE>\n    <LEN>1</LEN>\n    <ELE_HIDE></ELE_HIDE>\n    <ELE_DISABLED></ELE_DISABLED>\n    <ELE_NAME>search.txt.process_method</ELE_NAME>\n    <ELE_VALUE></ELE_VALUE>\n    <ELE_DEFAULT></ELE_DEFAULT>\n    <ELE_TYPE>select</ELE_TYPE>\n    <ELE_PARAM>size="1" class="form-control"</ELE_PARAM>\n    <SYS_LIST_ITEM>LI-HS-0111,HS000_107</SYS_LIST_ITEM>\n    <URL></URL>\n    <ELE_LIST></ELE_LIST>\n    <ELE_INIT></ELE_INIT>\n    <ELE_MEMO>提供服務類別</ELE_MEMO>\n    <DATA></DATA>\n  </Table1>\n  <Table1>\n    <NO>4</NO>\n    <seq>4</seq>\n    <KEY></KEY>\n    <NAME>cust</NAME>\n    <TITLE>進線個案</TITLE>\n    <TYPE>String</TYPE>\n    <LEN>10</LEN>\n    <ELE_HIDE></ELE_HIDE>\n    <ELE_DISABLED></ELE_DISABLED>\n    <ELE_NAME>search.txt.cust</ELE_NAME>\n    <ELE_VALUE></ELE_VALUE>\n    <ELE_DEFAULT></ELE_DEFAULT>\n    <ELE_TYPE>search_select</ELE_TYPE>\n    <ELE_PARAM>style="vertical-align: middle;height: 46px;border: 1px solid #ccc;border-radius: 4px;"</ELE_PARAM>\n    <SYS_LIST_ITEM>LI-HS-0113,HSD210_1</SYS_LIST_ITEM>\n    <URL></URL>\n    <ELE_LIST></ELE_LIST>\n    <ELE_INIT></ELE_INIT>\n    <ELE_MEMO>進線個案</ELE_MEMO>\n    <DATA></DATA>\n  </Table1>\n	<Table1>\n		<NO>5</NO>\n		<seq>5</seq>\n		<KEY></KEY>\n		<NOT_NULL> </NOT_NULL>\n		<NAME>datea,dateb</NAME>\n		<TITLE>進線日期</TITLE>\n		<TYPE>Date</TYPE>\n		<LEN>8</LEN>\n		<ELE_HIDE></ELE_HIDE>\n		<ELE_DISABLED></ELE_DISABLED>\n		<ELE_NAME>search.txt.proxydate</ELE_NAME>\n		<ELE_VALUE></ELE_VALUE>\n		<ELE_DEFAULT></ELE_DEFAULT>\n		<ELE_TYPE>daterange</ELE_TYPE>\n		<ELE_PARAM>style="width: 48%;"</ELE_PARAM>\n		<SYS_LIST_ITEM></SYS_LIST_ITEM>\n		<URL></URL>\n		<ELE_LIST></ELE_LIST>\n		<ELE_INIT></ELE_INIT>\n		<ELE_MEMO>進線日期</ELE_MEMO>\n		<DATA></DATA>\n	</Table1>\n	<Table1>\n		<NO>6</NO>\n		<seq>6</seq>\n		<KEY></KEY>\n		<NAME>event_process_status</NAME>\n		<TITLE>處理狀態</TITLE>\n		<TYPE>String</TYPE>\n		<LEN>1</LEN>\n		<ELE_HIDE></ELE_HIDE>\n		<ELE_DISABLED></ELE_DISABLED>\n		<ELE_NAME>search.txt.event_process_status</ELE_NAME>\n		<ELE_VALUE></ELE_VALUE>\n		<ELE_DEFAULT>0</ELE_DEFAULT>\n		<ELE_TYPE>select</ELE_TYPE>\n		<ELE_PARAM>class="form-control"</ELE_PARAM>\n		<SYS_LIST_ITEM>LI-HS-0039,HS000_39</SYS_LIST_ITEM>\n		<URL></URL>\n		<ELE_LIST></ELE_LIST>\n		<ELE_INIT></ELE_INIT>\n		<ELE_MEMO>處理狀態</ELE_MEMO>\n		<DATA></DATA>\n	</Table1>\n	<Table1>\n		<NO>7</NO>\n		<seq>7</seq>\n		<KEY></KEY>\n		<NAME>dateaf,datebf</NAME>\n		<TITLE>前次處理時間</TITLE>\n		<TYPE>Date</TYPE>\n		<LEN>8</LEN>\n		<ELE_HIDE></ELE_HIDE>\n		<ELE_DISABLED></ELE_DISABLED>\n		<ELE_NAME>search.txt.firsttime</ELE_NAME>\n		<ELE_VALUE></ELE_VALUE>\n		<ELE_DEFAULT></ELE_DEFAULT>\n		<ELE_TYPE>daterange</ELE_TYPE>\n		<ELE_PARAM>style="width: 48%;"</ELE_PARAM>\n		<SYS_LIST_ITEM></SYS_LIST_ITEM>\n		<URL></URL>\n		<ELE_LIST></ELE_LIST>\n		<ELE_INIT></ELE_INIT>\n		<ELE_MEMO>前次處理時間</ELE_MEMO>\n		<DATA></DATA>\n	</Table1>\n	<Table1>\n		<NO>8</NO>\n		<seq>8</seq>\n		<KEY></KEY>\n		<NAME>detonate_seq</NAME>\n		<TITLE>訊號編號</TITLE>\n		<TYPE>String</TYPE>\n		<LEN>10</LEN>\n		<ELE_HIDE></ELE_HIDE>\n		<ELE_DISABLED></ELE_DISABLED>\n		<ELE_NAME>search.txt.detonate_seq</ELE_NAME>\n		<ELE_VALUE></ELE_VALUE>\n		<ELE_DEFAULT></ELE_DEFAULT>\n		<ELE_TYPE>text</ELE_TYPE>\n		<ELE_PARAM>size="1" class="form-control"</ELE_PARAM>\n		<SYS_LIST_ITEM></SYS_LIST_ITEM>\n		<URL></URL>\n		<ELE_LIST></ELE_LIST>\n		<ELE_INIT></ELE_INIT>\n		<ELE_MEMO>訊號編號</ELE_MEMO>\n		<DATA></DATA>\n	</Table1>\n	<Table1>\n		<NO>9</NO>\n		<seq>9</seq>\n		<KEY></KEY>\n		<NAME>upuser</NAME>\n		<TITLE>處理人員</TITLE>\n		<TYPE>String</TYPE>\n		<LEN>10</LEN>\n		<ELE_HIDE></ELE_HIDE>\n		<ELE_DISABLED></ELE_DISABLED>\n		<ELE_NAME>search.txt.upuser</ELE_NAME>\n		<ELE_VALUE></ELE_VALUE>\n		<ELE_DEFAULT></ELE_DEFAULT>\n		<ELE_TYPE>select</ELE_TYPE>\n		<ELE_PARAM>size="1" class="form-control"</ELE_PARAM>\n		<SYS_LIST_ITEM>LI-HS-0122,HSC010_sear</SYS_LIST_ITEM>\n		<URL></URL>\n		<ELE_LIST></ELE_LIST>\n		<ELE_INIT></ELE_INIT>\n		<ELE_MEMO>處理人員</ELE_MEMO>\n		<DATA></DATA>\n	</Table1>\n</NewDataSet>']]
+}
+}

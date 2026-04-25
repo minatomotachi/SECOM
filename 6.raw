@@ -1,0 +1,45 @@
+POST https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?AJAX=1&do_action=ajax_get_SYS_ListItem&ListItem_SN=LI-HS-0122&req_name=&CACHE=0&listname=HSC010_sear&time=1777102788095 HTTP/1.1
+host: habc.secom.com.tw
+Connection: keep-alive
+Content-Length: 20
+sec-ch-ua-platform: "Windows"
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+Accept: text/html, */*; q=0.01
+sec-ch-ua: "Google Chrome";v="147", "Not.A/Brand";v="8", "Chromium";v="147"
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+sec-ch-ua-mobile: ?0
+Origin: https://habc.secom.com.tw
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?reload=3F9D4A77-EC1E-4BB9-BAF2-27A6F43BF389&SN=HSC010&SM_SN=HSC&ST_SN=HS
+Accept-Language: zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7
+Cookie: ASP.NET_SessionId=zwe0cp4o0vijbuejy4cajf5t; AUTH_TOKEN=ed5b05e3-258f-40ad-b298-2b91242d339c
+
+AJAX_ASYNC_X=1&=err!HTTP/1.1 200 OK
+Cache-Control: private
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: No-referrer-when-downgrade
+Content-Security-Policy: default-src *;img-src 'self' data:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline';
+Date: Sat, 25 Apr 2026 07:36:32 GMT
+Content-Length: 2262
+
+return {
+flg_error : 0
+, msg : "取得『系統下拉項目』"
+, on_error : function () { jalert(this.msg); return (false); }
+, on_success : function () {  }
+, property : {
+flg_get_list : 1
+, message : "取得『系統下拉項目』"
+, TotalRowCount : 57
+, str_xml_data : "['Value','Label']"
+, str_xml_schema : "['System.String','System.String']"
+, str_csv_data : [['','(全部)',''],['024422','024422 杜幸蓉',''],['032263','032263 吳侑靜',''],['075311','075311 賴姵瑜',''],['086070','086070 許瑞員',''],['111111','111111 家適得',''],['111112','111112 宏力測試',''],['113301','113301 曹瑞旻',''],['121100','121100 吳舜雯',''],['124753','124753 吳秉純',''],['129976','129976 侯文健',''],['129977','129977 白凱年',''],['129984','129984 高語婷',''],['129985','129985 陳益燊',''],['129992','129992 高世建',''],['133027','133027 林若婷',''],['133248','133248 黃佳琦',''],['133329','133329 程詩妤',''],['133418','133418 林姿吟',''],['133639','133639 陳郁雯',''],['133655','133655 潘嘉澤',''],['134261','134261 吳曉菁',''],['134503','134503 凊綪',''],['134538','134538 廖千頤',''],['134627','134627 林祈聖',''],['134821','134821 李建豐',''],['134848','134848 陳宇揚',''],['135143','135143 程鈺菁',''],['135585','135585 蕭雅方',''],['135593','135593 鄭善廷',''],['135828','135828 林位澤',''],['135909','135909 李育恩',''],['136093','136093 曾語慈',''],['136549','136549 翁偉倫',''],['141071','141071 曾郁玲',''],['141534','141534 古翔云',''],['142000','142000 鄭有廷',''],['142204','142204 吳佩璇',''],['142573','142573 許曉菁',''],['143723','143723 周嘉慧',''],['144606','144606 李宗叡',''],['145092','145092 黃妤婷',''],['145149','145149 趙柏汜',''],['145441','145441 林曉嵐',''],['146749','146749 許嘉恩',''],['147028','147028 蒲佳娸',''],['147087','147087 新進同仁',''],['147591','147591 許紫緹',''],['147613','147613 江品諭',''],['867292','867292 黃群超',''],['PEGGY','PEGGY 戴美珍',''],['SECOMQC','SECOMQC 江聰明',''],['TEMP','TEMP 護理客服1',''],['TEMP2','TEMP2 護理客服2',''],['TEMP3','TEMP3 護理客服3',''],['TEMP4','TEMP4 護理客服4',''],['TEMP5','TEMP5 護理客服5','']]
+}
+}

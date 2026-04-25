@@ -1,0 +1,45 @@
+POST https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?AJAX=1&do_action=ajax_get_SYS_ListItem&ListItem_SN=LI-HS-0039&req_name=&CACHE=0&listname=HS000_39&time=1777102788054 HTTP/1.1
+host: habc.secom.com.tw
+Connection: keep-alive
+Content-Length: 20
+sec-ch-ua-platform: "Windows"
+X-Requested-With: XMLHttpRequest
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+Accept: text/html, */*; q=0.01
+sec-ch-ua: "Google Chrome";v="147", "Not.A/Brand";v="8", "Chromium";v="147"
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+sec-ch-ua-mobile: ?0
+Origin: https://habc.secom.com.tw
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://habc.secom.com.tw/HC/HC/PG/HS/HSC/HSC010/HSC010.aspx?reload=3F9D4A77-EC1E-4BB9-BAF2-27A6F43BF389&SN=HSC010&SM_SN=HSC&ST_SN=HS
+Accept-Language: zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7
+Cookie: ASP.NET_SessionId=zwe0cp4o0vijbuejy4cajf5t; AUTH_TOKEN=ed5b05e3-258f-40ad-b298-2b91242d339c
+
+AJAX_ASYNC_X=1&=err!HTTP/1.1 200 OK
+Cache-Control: private
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: No-referrer-when-downgrade
+Content-Security-Policy: default-src *;img-src 'self' data:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline';
+Date: Sat, 25 Apr 2026 07:36:32 GMT
+Content-Length: 502
+
+return {
+flg_error : 0
+, msg : "取得『系統下拉項目』"
+, on_error : function () { jalert(this.msg); return (false); }
+, on_success : function () {  }
+, property : {
+flg_get_list : 1
+, message : "取得『系統下拉項目』"
+, TotalRowCount : 5
+, str_xml_data : "['Value','Label']"
+, str_xml_schema : "['System.Int32','System.String']"
+, str_csv_data : [['0','(全部)',''],['20005','已處理',''],['20004','列追蹤',''],['20002','處理中',''],['20001','未處理','']]
+}
+}
